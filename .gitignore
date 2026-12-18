@@ -1,0 +1,5 @@
+.venv/
+pycache/
+*.pyc
+*.png
+!paths_seed_1001.png
